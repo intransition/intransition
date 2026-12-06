@@ -9,6 +9,4 @@ anomaly detection on time series, with a focus on running models on edge devices
   [part 1](https://carlofanara.me/posts/data-science/2026-12-06-pv-anomalies-part-1.html).
 
 My main repositories live on [Codeberg](https://codeberg.org/carlofan); GitHub holds mirrors.
-Older repositories here are archived coursework and notes from 2014–2016.
-
 [carlofanara.me](https://carlofanara.me) · [LinkedIn](https://www.linkedin.com/in/carlofanara) · Co-author, *The PyPSA Handbook* (Elsevier, 2025)
