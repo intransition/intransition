@@ -1,11 +1,14 @@
-- 👋 Hi, I’m "intransition", Physicst and Data Scientist (well, the transiton - if any - occurred during 2014, though probably I'd better say 'evolved')
-- 👀 I’m interested in Data Science and Machine Learning and their pipelines; Symbolic Regression (GP, Genetic Programming) but also Information Theory and 
-         its implications therein (+ links to Statistical Mechanics and thermodynamics).
-- 🌱 I’m currently learning about Dynamical Systems and their practical aspects on Time Series (and technically, how to use 'Git packages', it seems handy...).
-- 💞️ I’m looking to collaborate on Data Science projects and R&D but I also do wear the 'BA hat'. So ask me about Customer needs gathering and 'Business Understanding (yes, THE good old CRISP-DM).
-- 📫 How to reach me? carlofan@mail.com
+### Carlo Fanara
 
-<!---
-intransition/intransition is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Physicist and data scientist. I work on energy systems, physics-based modelling and
+anomaly detection on time series, with a focus on running models on edge devices.
+
+**Current work**
+- [TimeScope](https://github.com/intransition/timescope): anomaly detection on photovoltaic
+  signals, with CI from the first commit. Design notes:
+  [part 1](https://carlofanara.me/posts/data-science/2026-12-06-pv-anomalies-part-1.html).
+
+My main repositories live on [Codeberg](https://codeberg.org/carlofan); GitHub holds mirrors.
+Older repositories here are archived coursework and notes from 2014–2016.
+
+[carlofanara.me](https://carlofanara.me) · [LinkedIn](https://www.linkedin.com/in/carlofanara) · Co-author, *The PyPSA Handbook* (Elsevier, 2025)
