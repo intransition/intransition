@@ -11,7 +11,7 @@ anomaly detection on time series, with a focus on running models on edge devices
 My main repositories live on [Codeberg](https://codeberg.org/carlofan); GitHub holds mirrors. I'm moving my project work to Codeberg (codeberg.org/carlofan), mirrored here. 
 Repositories are published one at a time, once each has a clean history, tests and documentation.
 Live now: TimeScope, anomaly detection on PV signals, with CI.
-Next up: timescope-explore (dashboard for linear and non-linear time series exploration), MH-PSO (a dashboard about GP and metaheuristics.
+Next up: timescope-explore (dashboard for linear and non-linear time series exploration), MH-PSO (a dashboard about GP and metaheuristics).
 More at carlofanara.me.
 
 
